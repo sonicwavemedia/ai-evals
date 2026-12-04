@@ -1,12 +1,13 @@
 # Failure Taxonomy · Ascend IQ
 
-Paste the markdown from the Module 2 Lab Guide (Activity 2) over this file, or upload the downloaded `failure-taxonomy.md` in its place, then commit.
-
 ## Top 3 Prioritized Failures
 
 | Rank | Failure | Trust Tag | Frequency | Severity |
 |---|---|---|---|---|
+| 1 | Incorrect Product Details | #HALLUCINATION | 9/20, HIGH | P0 |
+| 2 | Incorrect company data and opinion | #HALLUCINATION | 9/20, HIGH | P0 |
+| 3 | off-brand slang in outreach | #UX_TRUST | 1/20, LOW | P1 |
 
 ## #1 Risk · Business Impact
 
-_This failure matters because [technical error] results in [business impact]._
+This failure matters because pricing, or other product details, are most likely to be put in a deal or a competitive pitch, which would result in  damage trust on their and our end, which could harm relationships and reputation.
