@@ -1,20 +1,17 @@
-# Eval Suite · Ascend IQ
+# Eval Spec · Incorrect product data (#HALLUCINATION), an output risk
 
-Paste the markdown from the Module 3 Lab Guide (Activity 1) over this file, or upload the downloaded `eval-suite.md` in its place, then commit.
+| Part | Spec |
+|---|---|
+| Target risk | Incorrect product data (#HALLUCINATION), an output risk |
+| Evaluator | The rule check from Lab 1 |
+| Threshold | 100% accuracy in catches. Supported by: the rule check caught 1 of 1, the safety rule caught 1 of 1, the judge caught 1 of 1 |
+| Business stakes | Incorrect product data, pricing specifically, can seriously harm business relationships and impact client acquisition/retention |
+| Owner | PM owns and enforces |
 
-## P0 failure (carried from Module 2)
+## Messages
 
-_Your #1 failure, its tag, and the row that shows it._
+**Engineering · acceptance criteria:** Using the rule check from Lab 1, fail and block any answer in which a stated product detail, especially a price, does not exactly match the approved product data source or cannot be matched to it; pass an answer only when every product detail matches exactly. The check is accepted only when it catches 100% of the incorrect product data cases in the test set (today it catches 1 of 1).
 
-## The three checks
+**Design · what the user sees:** When the check blocks an answer, the user sees no product details or price at all, only a short message saying we couldn't confirm that product information, with a clear next step to get verified pricing (for example, contact their account rep).
 
-_Your rule check, safety rule and judge, each with what it looks at, when it passes and when it fails._
-
-## Results on the 20 Ascend IQ answers
-
-| Check | Caught | Missed (rows) | False alarms (rows) | My P0 row |
-|---|---|---|---|---|
-
-## Where the failure was caught
-
-## What I'd ship next
+**Leadership · risk and return:** This stops incorrect product data, pricing especially, from ever reaching a client, a mistake that can seriously harm business relationships and hurt client acquisition and retention. The cost is a single rule check that the PM owns and enforces, small next to losing a client over one wrong price.
